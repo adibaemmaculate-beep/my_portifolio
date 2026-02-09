@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #0a0f1a;
+  --surface: #112240;
+  --accent: #64ffda;
+  --code: #c792ea;
+  --text-primary: #e6f1ff;
+  --text-muted: #8892b0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--text-primary);
+}
+
+/* Prevent fixed header from covering section headings */
+section[id] {
+  scroll-margin-top: 5rem;
+}
