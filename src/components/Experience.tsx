@@ -2,21 +2,47 @@ export default function Experience() {
   const experiences = [
     {
       title: "Thayer School of Engineering, Dartmouth College",
-      role: "Research / Teaching Role",
+      role: "FYREE Intern",
       period: "January 2025 – June 2025",
       points: [
-        "Contributed to research and teaching initiatives in software engineering and computer science.",
-        "Collaborated with faculty and students on technical projects.",
+        "Developed an augmented-reality town-planning prototype enabling interactive exploration of infrastructure and spatial data.",
+        "Translated conceptual designs into functional engineering features through iterative prototyping.",
       ],
     },
     {
-      title: "Dartmouth College",
-      role: "Student",
-      period: "Expected June 2028",
+      title: "Dartmouth Academic Skills Center, Dartmouth College",
+      role: "Calculus Teaching Assistant",
+      period: "September 2025 – November 2025",
       points: [
-        "Pursuing degree in Computer Science / Engineering.",
-        "GPA: 3.8/4.0",
-        "Relevant coursework: Data Structures and Algorithms, Software Design, and more.",
+        "Led structured problem-solving sessions emphasizing analytical reasoning and logical decomposition.",
+        "Provided one-on-one academic support by diagnosing conceptual gaps and guiding rigorous solutions.",
+      ],
+    },
+    {
+      title: "STEAMINA, Ghana",
+      role: "Director of Technical Facilitations",
+      period: "March 2025 – Present",
+      points: [
+        "Direct hands-on robotics and engineering workshops for high school students from across Africa.",
+        "Lead building sessions, mentor facilitators and ensure smooth delivery of technical STEM content through proper curriculum building.",
+      ],
+    },
+    {
+      title: "African Science Academy Robotics Club, Ghana",
+      role: "Project Coordinator and Club President",
+      period: "August 2023 – June 2024",
+      points: [
+        "Facilitated brainstorming sessions and delegated tasks based on team members' strengths, promoting an inclusive and productive environment.",
+        "Spearheaded two creative solutions, MediBot and Eco-PowerBot, to address challenges of hospital congestion and waste recycling respectively.",
+      ],
+    },
+    {
+      title: "Evangelical Presbyterian Church School, Ghana",
+      role: "Volunteer Tutor",
+      period: "January 2023 – August 2023",
+      points: [
+        "Taught mathematics and IT to junior high school students.",
+        "Organized one-on-one and group instruction in core subjects for final-year students preparing for their final exams.",
       ],
     },
   ];
@@ -25,7 +51,7 @@ export default function Experience() {
     <section id="experience" className="py-24 px-6">
       <div className="max-w-6xl mx-auto">
         <h2 className="text-3xl md:text-4xl font-bold mb-16">
-          <span className="text-accent font-mono">02.</span> Experience
+          <span className="text-accent font-mono">03.</span> Experience
         </h2>
         <div className="space-y-12">
           {experiences.map((exp) => (

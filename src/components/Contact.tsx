@@ -6,7 +6,7 @@ export default function Contact() {
     <section id="contact" className="py-24 px-6">
       <div className="max-w-6xl mx-auto">
         <h2 className="text-3xl md:text-4xl font-bold mb-16">
-          <span className="text-accent font-mono">05.</span> Contact Me
+          <span className="text-accent font-mono">06.</span> Contact Me
         </h2>
         <div className="max-w-2xl">
           <p className="text-text-muted text-lg mb-8">

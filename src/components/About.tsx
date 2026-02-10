@@ -10,21 +10,21 @@ export default function About() {
         <div className="grid lg:grid-cols-2 gap-12 items-start">
           <div className="space-y-4 text-text-muted leading-relaxed">
             <p>
-              I&apos;m an experienced Software Engineer with a strong foundation in programming 
-              and a passion for building elegant UIs and crafting great APIs.
+              I&apos;m a student at Dartmouth College studying Computer Science and Mathematics, 
+              with a passion for building things and solving problems with code.
             </p>
             <p>
-              On the frontend, I use frameworks like React.js and Vue.js to consume APIs and 
-              build scalable applications. On the backend, I&apos;m skilled in building RESTful 
-              APIs, implementing continuous integration and delivery using GitHub Actions and 
-              Circle CI.
+              I enjoy working on the full stack—from frontend frameworks like React to backend logic 
+              in Java and Python—and I&apos;m always picking up new tools and concepts through coursework 
+              and side projects.
             </p>
             <p>
-              I&apos;m an avid fan of test-driven development and I believe that no feature is 
-              complete unless it is adequately tested.
+              Beyond class, I like to stay involved: I&apos;ve been a calculus TA, a volunteer tutor, 
+              and I lead technical workshops with STEAMINA for high school students. I also care 
+              about writing clear, thoughtful code and testing my work.
             </p>
             <p>
-              I love programming, learning new technologies, and everything in-between.
+              I love learning, building, and exploring where tech can make a difference.
             </p>
           </div>
           <div className="relative">

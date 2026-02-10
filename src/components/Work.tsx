@@ -15,12 +15,24 @@ export default function Work() {
     {
       title: "Emergency Resource Allocator (Java)",
       period: "2025",
-      description: "A system designed to optimize resource allocation during emergency situations.",
+      description: "A decision-support system to allocate constrained resources to incidents based on severity and availability.",
       points: [
-        "Implemented algorithms to efficiently distribute resources under constraints.",
-        "Built a robust backend with Java for resource management and allocation logic.",
+        "Designed a system that models real-world entities using object-oriented design and implements priority-based allocation logic.",
+        "Produced clear deployment plans highlighting tradeoffs when demand exceeds capacity.",
+        "Optimized allocation decisions under constrained resources, similar to risk-reward tradeoffs in competitive environments.",
       ],
-      tags: ["Java", "Algorithms", "Data Structures"],
+      tags: ["Java", "Algorithms", "Data Structures", "OOP"],
+    },
+    {
+      title: "Data Cleaning and Validation Pipeline (Python)",
+      period: "2025",
+      description: "An end-to-end data preprocessing pipeline to clean, validate, and summarize messy real-world datasets.",
+      points: [
+        "Built using Python's standard library to clean, validate, and summarize datasets.",
+        "Prepared high-integrity datasets suitable for downstream statistical analysis and modeling.",
+        "Generated transparent data-quality reports to support operational and decision-making workflows.",
+      ],
+      tags: ["Python", "Data Preprocessing", "Data Validation"],
     },
     {
       title: "Portfolio Website",
@@ -39,7 +51,7 @@ export default function Work() {
     <section id="work" className="py-24 px-6">
       <div className="max-w-6xl mx-auto">
         <h2 className="text-3xl md:text-4xl font-bold mb-16">
-          <span className="text-accent font-mono">03.</span> Work
+          <span className="text-accent font-mono">04.</span> Work
         </h2>
         <div className="grid md:grid-cols-2 gap-6">
           {projects.map((project) => (

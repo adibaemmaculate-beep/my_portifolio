@@ -17,10 +17,10 @@ export default function Hero() {
               I&apos;m Emmaculate Adiba.
             </h1>
             <p className="text-xl text-text-muted max-w-xl leading-relaxed mb-6">
-              I&apos;m a software engineer specializing in building exceptional software. 
-              Currently, I am focused on building products at{" "}
-              <span className="text-accent">Dartmouth College</span> and expanding my 
-              expertise in full-stack development.
+              I&apos;m a student at{" "}
+              <span className="text-accent">Dartmouth College</span> studying Computer Science 
+              and Mathematics. I love building software, from algorithms and data pipelines to 
+              web apps, and I&apos;m always learning something new.
             </p>
             <p className="text-text-muted italic mb-8">
               The world is better with great code in it.

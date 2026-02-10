@@ -7,11 +7,11 @@ import BackToTop from "@/components/BackToTop";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Emmaculate Adiba | Software Engineer",
-  description: "Personal portfolio of Emmaculate Weyamu Adiba - Software Engineer & Dartmouth College student",
+  title: "Emmaculate Adiba | Student & Developer",
+  description: "Personal portfolio of Emmaculate Weyamu Adiba - Dartmouth College student in Computer Science & Mathematics",
   openGraph: {
-    title: "Emmaculate Adiba | Software Engineer",
-    description: "Software Engineer & Dartmouth College student. Building exceptional software with React, TypeScript, and more.",
+    title: "Emmaculate Adiba | Student & Developer",
+    description: "Dartmouth College student studying CS & Math. Building software, teaching, and exploring tech.",
   },
 };
 

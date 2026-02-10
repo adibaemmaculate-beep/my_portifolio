@@ -5,10 +5,11 @@ import Link from "next/link";
 
 const navItems = [
   { href: "#about", label: "01. about me", number: "01", id: "about" },
-  { href: "#experience", label: "02. experience", number: "02", id: "experience" },
-  { href: "#work", label: "03. work", number: "03", id: "work" },
-  { href: "#blog", label: "04. blog", number: "04", id: "blog" },
-  { href: "#contact", label: "05. contact me", number: "05", id: "contact" },
+  { href: "#education", label: "02. education", number: "02", id: "education" },
+  { href: "#experience", label: "03. experience", number: "03", id: "experience" },
+  { href: "#work", label: "04. work", number: "04", id: "work" },
+  { href: "#blog", label: "05. blog", number: "05", id: "blog" },
+  { href: "#contact", label: "06. contact me", number: "06", id: "contact" },
 ];
 
 export default function Header() {
@@ -57,14 +58,12 @@ export default function Header() {
             </li>
           ))}
         </ul>
-        <a
-          href="/resume.pdf"
-          target="_blank"
-          rel="noopener noreferrer"
+        <Link
+          href="/resume"
           className="text-sm text-accent border border-accent px-4 py-2 rounded hover:bg-accent/10 transition-colors"
         >
           Resume
-        </a>
+        </Link>
         </div>
 
         {/* Mobile Menu Button */}
@@ -115,15 +114,13 @@ export default function Header() {
               </li>
             ))}
             <li className="pt-2 border-t border-white/10">
-              <a
-                href="/resume.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
+              <Link
+                href="/resume"
                 className="text-accent block py-2"
                 onClick={() => setMobileMenuOpen(false)}
               >
                 Resume
-              </a>
+              </Link>
             </li>
           </ul>
         </div>

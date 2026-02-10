@@ -1,5 +1,6 @@
 import Hero from "@/components/Hero";
 import About from "@/components/About";
+import Education from "@/components/Education";
 import Experience from "@/components/Experience";
 import Work from "@/components/Work";
 import Blog from "@/components/Blog";
@@ -12,6 +13,9 @@ export default function Home() {
       <Hero />
       <AnimatedSection>
         <About />
+      </AnimatedSection>
+      <AnimatedSection>
+        <Education />
       </AnimatedSection>
       <AnimatedSection>
         <Experience />
