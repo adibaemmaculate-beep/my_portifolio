@@ -1,40 +1,63 @@
 "use client";
 
-import { useRef, useEffect, useState } from "react";
+import { motion, type Variants } from "framer-motion";
+
+type AnimationVariant = "fadeUp" | "fadeDown" | "fadeLeft" | "fadeRight" | "scale" | "blur";
+
+const variants: Record<AnimationVariant, Variants> = {
+  fadeUp: {
+    hidden: { opacity: 0.4, y: 32 },
+    visible: { opacity: 1, y: 0 },
+  },
+  fadeDown: {
+    hidden: { opacity: 0.4, y: -32 },
+    visible: { opacity: 1, y: 0 },
+  },
+  fadeLeft: {
+    hidden: { opacity: 0.4, x: -32 },
+    visible: { opacity: 1, x: 0 },
+  },
+  fadeRight: {
+    hidden: { opacity: 0.4, x: 32 },
+    visible: { opacity: 1, x: 0 },
+  },
+  scale: {
+    hidden: { opacity: 0.4, scale: 0.96 },
+    visible: { opacity: 1, scale: 1 },
+  },
+  blur: {
+    hidden: { opacity: 0.6, filter: "blur(4px)" },
+    visible: { opacity: 1, filter: "blur(0px)" },
+  },
+};
 
 export default function AnimatedSection({
   children,
   className = "",
+  variant = "fadeUp",
+  delay = 0,
+  duration = 0.6,
 }: {
   children: React.ReactNode;
   className?: string;
+  variant?: AnimationVariant;
+  delay?: number;
+  duration?: number;
 }) {
-  const ref = useRef<HTMLDivElement>(null);
-  const [isVisible, setIsVisible] = useState(false);
-
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) setIsVisible(true);
-      },
-      { threshold: 0.1 }
-    );
-    observer.observe(el);
-    return () => observer.disconnect();
-  }, []);
-
   return (
-    <div
-      ref={ref}
-      className={`transition-all duration-600 ease-out ${
-        isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
-      } ${className}`}
-      style={{ transitionDuration: "600ms" }}
+    <motion.div
+      initial="visible"
+      whileInView="visible"
+      viewport={{ once: true, amount: 0.05, margin: "0px 0px -10% 0px" }}
+      transition={{
+        duration,
+        delay,
+        ease: [0.25, 0.4, 0.25, 1],
+      }}
+      variants={variants[variant]}
+      className={className}
     >
       {children}
-    </div>
+    </motion.div>
   );
 }

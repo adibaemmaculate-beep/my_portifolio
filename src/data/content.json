@@ -1,0 +1,305 @@
+{
+  "hero": {
+    "greeting": "Hi, my name is",
+    "name": "Emmaculate Adiba",
+    "description": "Computer Science & Mathematics student at <accent>Dartmouth College</accent> building AI, AR, and data-driven systems for real-world impact.",
+    "secondaryDescription": "I am a first-generation international student from Ghana with interests in software engineering, machine learning, quantitative finance, and emerging technologies.",
+    "highlights": [
+      { "emoji": "🏆", "text": "AI for Real-World Impact Award (Technigala 2026)" },
+      { "emoji": "🔬", "text": "FYREE Research Intern" },
+      { "emoji": "📚", "text": "Dartmouth CS + Mathematics" },
+      { "emoji": "🌍", "text": "First-Generation Student from Ghana" },
+      { "emoji": "👩🏾‍🏫", "text": "Peer Mentor & Tutor" }
+    ],
+    "ctaPrimary": { "text": "Resume", "href": "/resume" },
+    "ctaSecondary": { "text": "Contact", "href": "#contact" },
+    "techStack": [
+      "Python",
+      "Java",
+      "C",
+      "React",
+      "Next.js",
+      "Unity",
+      "Git",
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Quantitative Finance",
+      "Augmented Reality"
+    ]
+  },
+  "about": {
+    "sectionNumber": "01",
+    "title": "About Me",
+    "paragraphs": [
+      "I grew up in Ghana, where curiosity about how things work led me from science competitions to leading robotics teams and representing my school on national stages. Those early experiences taught me that technology is most powerful when it serves real people and communities.",
+      "Today I study Computer Science and Mathematics at Dartmouth College, combining rigorous theory with hands-on building. Whether I am prototyping augmented reality systems, designing AI applications, or optimizing algorithms, I am driven by a single question: how can this create meaningful impact?",
+      "My interests span software engineering, machine learning, augmented reality, and quantitative systems — fields where analytical thinking meets creative problem-solving. I am especially drawn to projects that bridge research and practice.",
+      "Beyond building, I invest in people. As a peer mentor, tutor, and STEM workshop leader, I help students navigate academic challenges and discover their own potential in technology."
+    ],
+    "image": "/IMG_3446.jpg",
+    "imageAlt": "Emmaculate Adiba — professional headshot"
+  },
+  "education": {
+    "sectionNumber": "02",
+    "title": "Education",
+    "items": [
+      {
+        "title": "Dartmouth College",
+        "location": "Hanover, NH",
+        "role": "Bachelor of Arts — Computer Science & Mathematics",
+        "period": "Expected June 2028",
+        "coursework": [
+          "Data Structures and Algorithms",
+          "Linear Algebra",
+          "Numerical Methods",
+          "Probability",
+          "Software Design and Implementation",
+          "Object-Oriented Programming"
+        ],
+        "highlights": [
+          "Dartmouth King Scholar",
+          "FYREE Research Awardee"
+        ],
+        "points": []
+      },
+      {
+        "title": "African Science Academy",
+        "location": "Ghana — Tema",
+        "role": "A-Level Program",
+        "period": "2023 – 2024",
+        "coursework": [],
+        "highlights": [
+          "Student Body President",
+          "Robotics Club President",
+          "Most Disciplined Student Award"
+        ],
+        "points": ["GPA: 4.00"]
+      },
+      {
+        "title": "Bolgatanga Girls Senior High School",
+        "location": "Ghana — Bolgatanga",
+        "role": "WASSCE",
+        "period": "August 2022",
+        "coursework": [],
+        "highlights": [
+          "Overall Best Graduating Student",
+          "National Science and Math Quiz Contestant"
+        ],
+        "points": ["GPA: 4.00"]
+      }
+    ]
+  },
+  "experience": {
+    "sectionNumber": "03",
+    "title": "Experience",
+    "items": [
+      {
+        "organization": "Dartmouth College",
+        "role": "FYREE Research Intern",
+        "period": "January 2025 – June 2025",
+        "points": [
+          "Developed an augmented reality town-planning platform",
+          "Built interactive visualization tools for urban development",
+          "Worked on user-centered design and prototyping",
+          "Collaborated with interdisciplinary teams"
+        ]
+      },
+      {
+        "organization": "STEAMINA",
+        "role": "Director of Technical Facilitations",
+        "period": "March 2025 – Present",
+        "points": [
+          "Led STEM workshops across Africa",
+          "Mentored students in robotics and engineering",
+          "Organized technical learning initiatives"
+        ]
+      },
+      {
+        "organization": "Dartmouth College",
+        "role": "Library Desk Assistant",
+        "period": "2025 – Present",
+        "points": [
+          "Assisted students and faculty",
+          "Managed library operations",
+          "Delivered customer support"
+        ]
+      },
+      {
+        "organization": "Dartmouth College",
+        "role": "First-Generation Student Peer Mentor",
+        "period": "2025 – Present",
+        "points": [
+          "Mentored incoming first-generation students",
+          "Provided academic and social guidance"
+        ]
+      }
+    ]
+  },
+  "work": {
+    "sectionNumber": "04",
+    "title": "Featured Projects",
+    "subtitle": "Research, AI, and systems built for real-world impact.",
+    "projects": [
+      {
+        "title": "AR Town Planning Platform",
+        "category": "Research | AR | Unity",
+        "period": "2025",
+        "description": "An augmented reality platform that allows communities to visualize proposed urban developments by replacing existing buildings with interactive 3D models.",
+        "features": [
+          "Real-time AR visualization",
+          "Adjustable building heights",
+          "Seasonal and lighting simulations",
+          "User-uploaded building models"
+        ],
+        "tags": ["Unity", "AR", "C#", "Urban Planning", "Research"],
+        "featured": true,
+        "github": "https://github.com/adibaemmaculate-beep",
+        "learnMore": "#projects"
+      },
+      {
+        "title": "Bite Buddy",
+        "category": "AI | Product Design",
+        "period": "2025",
+        "description": "An AI-powered student wellness application designed to help students maintain healthy eating habits while balancing demanding academic schedules.",
+        "features": [],
+        "tags": ["AI", "Product Design", "Wellness", "Python"],
+        "featured": false,
+        "github": "https://github.com/adibaemmaculate-beep",
+        "learnMore": "#projects"
+      },
+      {
+        "title": "AI for Real-World Impact Project",
+        "category": "Award Winning | AI",
+        "period": "2026",
+        "description": "Technigala 2026 project recognized with the AI for Real-World Impact Award for leveraging artificial intelligence to address meaningful real-world challenges.",
+        "features": [],
+        "tags": ["AI", "Machine Learning", "Award Winning"],
+        "featured": false,
+        "github": "https://github.com/adibaemmaculate-beep",
+        "learnMore": "#projects"
+      },
+      {
+        "title": "Emergency Resource Allocator",
+        "category": "Java | Algorithms",
+        "period": "2025",
+        "description": "A decision-support system that allocates constrained resources to emergency incidents using priority-based optimization logic.",
+        "features": [],
+        "tags": ["Java", "Algorithms", "OOP", "Optimization"],
+        "featured": false,
+        "github": "https://github.com/adibaemmaculate-beep",
+        "learnMore": "#projects"
+      },
+      {
+        "title": "Data Cleaning and Validation Pipeline",
+        "category": "Python | Data Engineering",
+        "period": "2025",
+        "description": "An end-to-end preprocessing pipeline for cleaning, validating, and summarizing real-world datasets.",
+        "features": [],
+        "tags": ["Python", "Data Engineering", "ETL", "Validation"],
+        "featured": false,
+        "github": "https://github.com/adibaemmaculate-beep",
+        "learnMore": "#projects"
+      }
+    ]
+  },
+  "awards": {
+    "sectionNumber": "05",
+    "title": "Awards & Recognition",
+    "subtitle": "Honors that reflect research excellence, leadership, and academic achievement.",
+    "items": [
+      { "emoji": "🏆", "title": "AI for Real-World Impact Award", "detail": "Technigala 2026" },
+      { "emoji": "🏅", "title": "Dartmouth King Scholar", "detail": "Full scholarship for international leadership" },
+      { "emoji": "🔬", "title": "FYREE Research Awardee", "detail": "First Year Research in Engineering Experience" },
+      { "emoji": "💼", "title": "Citi Early Identification Program", "detail": "Technology Track" },
+      { "emoji": "🧮", "title": "Mathematics Olympiad Participation", "detail": "National competition" }
+    ]
+  },
+  "leadership": {
+    "sectionNumber": "06",
+    "title": "Leadership",
+    "subtitle": "Building communities and empowering the next generation of technologists.",
+    "items": [
+      {
+        "title": "Student Body President",
+        "organization": "African Science Academy",
+        "period": "2023 – 2024"
+      },
+      {
+        "title": "Robotics Club President",
+        "organization": "African Science Academy",
+        "period": "2023 – 2024"
+      },
+      {
+        "title": "National Science and Mathematics Quiz Captain",
+        "organization": "Bolgatanga Girls Senior High School",
+        "period": "2021 – 2022"
+      },
+      {
+        "title": "Director of Technical Facilitations",
+        "organization": "STEAMINA",
+        "period": "2025 – Present"
+      },
+      {
+        "title": "First-Generation Student Peer Mentor",
+        "organization": "Dartmouth College",
+        "period": "2025 – Present"
+      }
+    ]
+  },
+  "blog": {
+    "sectionNumber": "07",
+    "title": "Thoughts & Insights",
+    "subtitle": "Reflections on research, learning, and the journey from Ghana to Dartmouth.",
+    "posts": [
+      {
+        "title": "Building an AR Town Planning Platform",
+        "platform": "Coming Soon",
+        "url": "#",
+        "excerpt": "Lessons from developing an augmented reality system for community-driven urban visualization.",
+        "date": "2026"
+      },
+      {
+        "title": "Lessons from Winning an AI Award",
+        "platform": "Coming Soon",
+        "url": "#",
+        "excerpt": "What Technigala taught me about building AI that matters beyond the classroom.",
+        "date": "2026"
+      },
+      {
+        "title": "From Ghana to Dartmouth: Why I Chose CS & Math",
+        "platform": "Essay",
+        "url": "/blog/from-ghana-to-dartmouth",
+        "excerpt": "Navigating academics, identity, and ambition as a first-generation international student from Ghana to Dartmouth.",
+        "date": "June 2026"
+      },
+      {
+        "title": "Understanding Eigenvectors Intuitively",
+        "platform": "Coming Soon",
+        "url": "#",
+        "excerpt": "A visual approach to linear algebra concepts that power machine learning and data science.",
+        "date": "2025"
+      }
+    ]
+  },
+  "contact": {
+    "sectionNumber": "08",
+    "title": "Let's build something together.",
+    "subtitle": "I am always excited to discuss software engineering, research, AI, quantitative finance, and opportunities to build impactful technology.",
+    "email": "emmaculate.w.adiba.28@dartmouth.edu",
+    "phone": "603-349-9250",
+    "location": "Hanover, NH",
+    "resumeHref": "/resume"
+  },
+  "social": {
+    "links": [
+      { "platform": "GitHub", "url": "https://github.com/adibaemmaculate-beep" },
+      { "platform": "LinkedIn", "url": "https://linkedin.com/in/Emmaculate28" }
+    ]
+  },
+  "meta": {
+    "name": "Emmaculate Adiba",
+    "title": "Emmaculate Adiba | CS & Math @ Dartmouth",
+    "description": "Portfolio of Emmaculate Adiba — Dartmouth Computer Science & Mathematics student building AI, AR, and data-driven systems for real-world impact.",
+    "footerText": "Designed & Built by Emmaculate Adiba"
+  }
+}

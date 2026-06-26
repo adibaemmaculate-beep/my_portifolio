@@ -1,83 +1,93 @@
-export default function Experience() {
-  const experiences = [
-    {
-      title: "Thayer School of Engineering, Dartmouth College",
-      role: "FYREE Intern",
-      period: "January 2025 – June 2025",
-      points: [
-        "Developed an augmented-reality town-planning prototype enabling interactive exploration of infrastructure and spatial data.",
-        "Translated conceptual designs into functional engineering features through iterative prototyping.",
-      ],
-    },
-    {
-      title: "Dartmouth Academic Skills Center, Dartmouth College",
-      role: "Calculus Teaching Assistant",
-      period: "September 2025 – November 2025",
-      points: [
-        "Led structured problem-solving sessions emphasizing analytical reasoning and logical decomposition.",
-        "Provided one-on-one academic support by diagnosing conceptual gaps and guiding rigorous solutions.",
-      ],
-    },
-    {
-      title: "STEAMINA, Ghana",
-      role: "Director of Technical Facilitations",
-      period: "March 2025 – Present",
-      points: [
-        "Direct hands-on robotics and engineering workshops for high school students from across Africa.",
-        "Lead building sessions, mentor facilitators and ensure smooth delivery of technical STEM content through proper curriculum building.",
-      ],
-    },
-    {
-      title: "African Science Academy Robotics Club, Ghana",
-      role: "Project Coordinator and Club President",
-      period: "August 2023 – June 2024",
-      points: [
-        "Facilitated brainstorming sessions and delegated tasks based on team members' strengths, promoting an inclusive and productive environment.",
-        "Spearheaded two creative solutions, MediBot and Eco-PowerBot, to address challenges of hospital congestion and waste recycling respectively.",
-      ],
-    },
-    {
-      title: "Evangelical Presbyterian Church School, Ghana",
-      role: "Volunteer Tutor",
-      period: "January 2023 – August 2023",
-      points: [
-        "Taught mathematics and IT to junior high school students.",
-        "Organized one-on-one and group instruction in core subjects for final-year students preparing for their final exams.",
-      ],
-    },
-  ];
+"use client";
 
+import { motion } from "framer-motion";
+import AnimatedSection from "./AnimatedSection";
+import { HiOutlineBriefcase } from "react-icons/hi2";
+import type { SiteContent } from "@/lib/content";
+
+export default function Experience({ data }: { data: SiteContent["experience"] }) {
   return (
-    <section id="experience" className="py-24 px-6">
+    <section id="experience" className="section-padding px-6 relative">
       <div className="max-w-6xl mx-auto">
-        <h2 className="text-3xl md:text-4xl font-bold mb-16">
-          <span className="text-accent font-mono">03.</span> Experience
-        </h2>
-        <div className="space-y-12">
-          {experiences.map((exp) => (
-            <div
-              key={exp.title}
-              className="group hover:bg-surface/50 rounded-lg p-6 transition-colors"
-            >
-              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-4">
-                <h3 className="text-xl font-semibold text-text-primary">
-                  {exp.title}
-                </h3>
-                <span className="text-accent text-sm font-mono">{exp.period}</span>
-              </div>
-              {exp.role && (
-                <p className="text-accent-muted text-sm mb-4">{exp.role}</p>
-              )}
-              <ul className="space-y-2 text-text-muted">
-                {exp.points.map((point) => (
-                  <li key={point} className="flex gap-3">
-                    <span className="text-accent mt-1.5">▹</span>
-                    <span>{point}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
+        <AnimatedSection variant="fadeUp">
+          <h2 className="section-heading">
+            <span className="text-accent font-mono text-lg block mb-2">
+              {data.sectionNumber}.
+            </span>
+            {data.title}
+          </h2>
+        </AnimatedSection>
+
+        <div className="relative">
+          <motion.div
+            initial={{ scaleY: 0 }}
+            whileInView={{ scaleY: 1 }}
+            viewport={{ once: true }}
+            transition={{ duration: 2, ease: "easeInOut" }}
+            className="absolute left-4 md:left-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-accent/50 via-accent/20 to-transparent origin-top"
+          />
+
+          <div className="space-y-14 md:space-y-20">
+            {data.items.map((exp, index) => {
+              const isLeft = index % 2 === 0;
+              return (
+                <AnimatedSection
+                  key={`${exp.role}-${exp.organization}`}
+                  variant={isLeft ? "fadeRight" : "fadeLeft"}
+                  delay={index * 0.12}
+                >
+                  <div
+                    className={`relative flex items-start gap-8 ${
+                      isLeft ? "md:flex-row" : "md:flex-row-reverse"
+                    }`}
+                  >
+                    <div className="absolute left-4 md:left-1/2 -translate-x-1/2 z-10">
+                      <motion.div
+                        whileInView={{ scale: [0, 1.2, 1] }}
+                        viewport={{ once: true }}
+                        transition={{ delay: index * 0.12 + 0.3, duration: 0.5 }}
+                        className="w-8 h-8 rounded-full bg-background border-2 border-accent flex items-center justify-center"
+                      >
+                        <HiOutlineBriefcase className="w-4 h-4 text-accent" />
+                      </motion.div>
+                    </div>
+
+                    <div
+                      className={`ml-16 md:ml-0 md:w-[calc(50%-2rem)] ${
+                        isLeft ? "" : "md:ml-auto"
+                      }`}
+                    >
+                      <motion.div
+                        whileHover={{ y: -4 }}
+                        transition={{ duration: 0.3 }}
+                        className="p-6 md:p-7 rounded-2xl glass hover:shadow-xl hover:shadow-accent/10 transition-all duration-300 group"
+                      >
+                        <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-2">
+                          <h3 className="text-lg font-semibold text-text-primary group-hover:text-accent transition-colors">
+                            {exp.role}
+                          </h3>
+                          <span className="text-accent text-xs font-mono px-3 py-1 rounded-full bg-accent/10 whitespace-nowrap flex-shrink-0">
+                            {exp.period}
+                          </span>
+                        </div>
+                        <p className="text-accent-muted text-sm mb-4 font-medium">
+                          {exp.organization}
+                        </p>
+                        <ul className="space-y-2">
+                          {exp.points.map((point) => (
+                            <li key={point} className="flex gap-3 text-text-muted text-sm">
+                              <span className="text-accent mt-0.5 flex-shrink-0">▹</span>
+                              <span>{point}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      </motion.div>
+                    </div>
+                  </div>
+                </AnimatedSection>
+              );
+            })}
+          </div>
         </div>
       </div>
     </section>

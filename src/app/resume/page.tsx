@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Image from "next/image";
+import ResumeViewer from "@/components/ResumeViewer";
 
 export const metadata: Metadata = {
-  title: "Resume | Emmaculate Weyamu Adiba",
-  description: "Resume of Emmaculate Weyamu Adiba - Dartmouth College, Computer Science & Mathematics",
+  title: "Resume | Emmaculate Adiba",
+  description:
+    "Resume of Emmaculate Adiba — Dartmouth College, Computer Science & Mathematics",
 };
 
 export default function ResumePage() {
@@ -18,27 +19,26 @@ export default function ResumePage() {
           >
             <span aria-hidden>←</span> Back to home
           </Link>
-          <a
-            href="/resume.png"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-sm text-accent border border-accent px-4 py-2 rounded hover:bg-accent/10 transition-colors w-fit"
-          >
-            Open image in new tab
-          </a>
+          <div className="flex flex-wrap gap-3">
+            <a
+              href="/resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-sm text-accent border border-accent px-4 py-2 rounded-full hover:bg-accent/10 transition-colors w-fit"
+            >
+              Open in new tab
+            </a>
+            <a
+              href="/resume.pdf"
+              download="Emmaculate_Adiba_Resume.pdf"
+              className="text-sm text-accent border border-accent px-4 py-2 rounded-full hover:bg-accent/10 transition-colors w-fit"
+            >
+              Download PDF
+            </a>
+          </div>
         </div>
 
-        <div className="bg-white rounded-lg overflow-hidden shadow-xl">
-          <Image
-            src="/resume.png"
-            alt="Emmaculate Weyamu Adiba - Resume"
-            width={1200}
-            height={1600}
-            className="w-full h-auto"
-            priority
-            unoptimized
-          />
-        </div>
+        <ResumeViewer />
       </div>
     </main>
   );

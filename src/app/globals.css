@@ -2,13 +2,32 @@
 @tailwind components;
 @tailwind utilities;
 
+/* ── Light theme (default) ── */
 :root {
-  --background: #0a0f1a;
-  --surface: #112240;
+  --background: #fafafa;
+  --surface: #ffffff;
+  --surface-hover: #f0f0f0;
+  --accent: #6d28d9;
+  --accent-muted: #8b5cf6;
+  --accent-glow: rgba(109, 40, 217, 0.3);
+  --code: #d946ef;
+  --text-primary: #1a1a2e;
+  --text-muted: #64748b;
+  --border-color: rgba(0, 0, 0, 0.08);
+}
+
+/* ── Dark theme ── */
+.dark {
+  --background: #0a0a0f;
+  --surface: #12121a;
+  --surface-hover: #1a1a2e;
   --accent: #64ffda;
+  --accent-muted: #4fd1c5;
+  --accent-glow: rgba(100, 255, 218, 0.15);
   --code: #c792ea;
   --text-primary: #e6f1ff;
   --text-muted: #8892b0;
+  --border-color: rgba(255, 255, 255, 0.06);
 }
 
 html {
@@ -18,9 +37,267 @@ html {
 body {
   background-color: var(--background);
   color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 /* Prevent fixed header from covering section headings */
 section[id] {
   scroll-margin-top: 5rem;
+}
+
+/* ── Scrollbar styling ── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--accent-muted);
+  border-radius: 3px;
+}
+
+/* ── Selection ── */
+::selection {
+  background: var(--accent-glow);
+  color: var(--text-primary);
+}
+
+/* ── Glow cursor trail ── */
+.cursor-glow {
+  pointer-events: none;
+  position: fixed;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--accent-glow) 0%, transparent 70%);
+  transform: translate(-50%, -50%);
+  z-index: 0;
+  opacity: 0.5;
+  transition: opacity 0.3s ease;
+}
+
+/* ── Glassmorphism utility ── */
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--border-color);
+}
+
+.dark .glass {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+/* ── Text gradient ── */
+.text-gradient {
+  background: linear-gradient(135deg, var(--accent), var(--accent-muted), var(--code));
+  background-size: 200% 200%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ── Horizontal scroll for work section ── */
+.horizontal-scroll-section {
+  overflow: hidden;
+}
+
+/* ── Magnetic button ── */
+.magnetic-btn {
+  transition: transform 0.2s ease;
+}
+
+/* ── Section divider ── */
+.section-divider {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border-color), transparent);
+  margin: 0.5rem 0;
+}
+
+/* ── Section spacing & typography ── */
+.section-padding {
+  padding-top: 6rem;
+  padding-bottom: 6rem;
+}
+
+@media (min-width: 768px) {
+  .section-padding {
+    padding-top: 7rem;
+    padding-bottom: 7rem;
+  }
+}
+
+.section-heading {
+  font-size: 1.875rem;
+  font-weight: 700;
+  margin-bottom: 0;
+  letter-spacing: -0.02em;
+}
+
+@media (min-width: 768px) {
+  .section-heading {
+    font-size: 2.25rem;
+  }
+}
+
+/* ── Blog article ── */
+.blog-article {
+  position: relative;
+}
+
+.blog-article-header {
+  margin-bottom: 2.5rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.blog-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--accent);
+  margin-bottom: 2rem;
+  transition: opacity 0.2s ease;
+}
+
+.blog-back-link:hover {
+  opacity: 0.8;
+}
+
+.blog-article-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+  margin-bottom: 1rem;
+}
+
+.blog-article-title {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  margin-bottom: 1.25rem;
+}
+
+.blog-article-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-jetbrains), ui-monospace, monospace;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-bottom: 1.25rem;
+}
+
+.blog-meta-dot {
+  opacity: 0.5;
+}
+
+.blog-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.blog-tag {
+  font-family: var(--font-jetbrains), ui-monospace, monospace;
+  font-size: 0.7rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 9999px;
+  border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+  color: var(--accent);
+}
+
+.blog-article-body {
+  font-size: 1.0625rem;
+  line-height: 1.85;
+  color: var(--text-muted);
+}
+
+.blog-article-body p {
+  margin-bottom: 1.5rem;
+}
+
+.blog-article-body strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.blog-lead {
+  font-size: 1.125rem;
+  line-height: 1.8;
+  color: var(--text-primary);
+  padding-left: 1rem;
+  border-left: 3px solid var(--accent);
+}
+
+.blog-closing {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  font-style: italic;
+}
+
+.blog-article-footer {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border-color);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.blog-signature {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.blog-cta {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--accent);
+  padding: 0.5rem 1.25rem;
+  border-radius: 9999px;
+  border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+  transition: background-color 0.2s ease;
+}
+
+.blog-cta:hover {
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+}
+
+/* Hide scrollbar in nav pill */
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+/* Subtle section ambient glow */
+.section-padding::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse 60% 40% at 50% 0%,
+    var(--accent-glow),
+    transparent 70%
+  );
+  opacity: 0.35;
+  pointer-events: none;
+  z-index: -1;
 }
