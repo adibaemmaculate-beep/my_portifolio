@@ -141,6 +141,36 @@
     "subtitle": "Research, AI, and systems built for real-world impact.",
     "projects": [
       {
+        "title": "Strategy Backtester",
+        "category": "Quantitative Finance | Python",
+        "period": "2026",
+        "description": "A strategy-agnostic equity backtesting engine for systematic trading research, supporting signal-driven strategies, portfolio simulation, and performance analytics.",
+        "features": [
+          "Strategy-agnostic backtesting framework",
+          "Equity portfolio simulation",
+          "Performance and risk analytics"
+        ],
+        "tags": ["Python", "Quantitative Finance", "Backtesting", "Trading"],
+        "featured": true,
+        "github": "https://github.com/adibaemmaculate-beep/strategy-backtester",
+        "learnMore": "https://github.com/adibaemmaculate-beep/strategy-backtester"
+      },
+      {
+        "title": "Options Pricing Lab",
+        "category": "Quantitative Finance | Python",
+        "period": "2026",
+        "description": "A European options pricing lab comparing Black-Scholes closed-form pricing with Monte Carlo simulation and variance-reduction techniques.",
+        "features": [
+          "Black-Scholes analytical pricing",
+          "Monte Carlo simulation",
+          "Variance reduction methods"
+        ],
+        "tags": ["Python", "Options Pricing", "Monte Carlo", "Black-Scholes"],
+        "featured": true,
+        "github": "https://github.com/adibaemmaculate-beep/options-pricing-lab",
+        "learnMore": "https://github.com/adibaemmaculate-beep/options-pricing-lab"
+      },
+      {
         "title": "AR Town Planning Platform",
         "category": "Research | AR | Unity",
         "period": "2025",

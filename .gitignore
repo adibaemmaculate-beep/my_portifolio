@@ -19,6 +19,7 @@
 # misc
 .DS_Store
 *.pem
+.venv-resume/
 
 # debug
 npm-debug.log*
