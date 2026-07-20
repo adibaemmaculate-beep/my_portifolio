@@ -19,6 +19,16 @@ const PROJECT_THEMES: Record<
   string,
   { gradient: string; icon: IconType; glow: string }
 > = {
+  "Strategy Backtester": {
+    gradient: "from-sky-500/20 via-accent/10 to-indigo-500/20",
+    icon: HiOutlineBolt,
+    glow: "from-sky-400/30",
+  },
+  "Options Pricing Lab": {
+    gradient: "from-violet-500/20 via-accent/10 to-fuchsia-500/15",
+    icon: HiOutlineCircleStack,
+    glow: "from-violet-400/25",
+  },
   "AR Town Planning Platform": {
     gradient: "from-cyan-500/20 via-accent/10 to-violet-500/20",
     icon: HiOutlineCube,
@@ -165,7 +175,7 @@ function ProjectCard({
 }
 
 export default function Work({ data }: { data: SiteContent["work"] }) {
-  const featured = data.projects.find((p) => p.featured);
+  const featured = data.projects.filter((p) => p.featured);
   const rest = data.projects.filter((p) => !p.featured);
 
   return (
@@ -182,10 +192,22 @@ export default function Work({ data }: { data: SiteContent["work"] }) {
         </AnimatedSection>
 
         <div className="space-y-8">
-          {featured && (
-            <AnimatedSection variant="scale" delay={0.1}>
-              <ProjectCard project={featured} index={0} featured />
-            </AnimatedSection>
+          {featured.length > 0 && (
+            <div className="grid md:grid-cols-2 gap-8">
+              {featured.map((project, index) => (
+                <AnimatedSection
+                  key={project.title}
+                  variant="scale"
+                  delay={0.1 + index * 0.08}
+                >
+                  <ProjectCard
+                    project={project}
+                    index={index}
+                    featured={featured.length === 1}
+                  />
+                </AnimatedSection>
+              ))}
+            </div>
           )}
 
           <div className="grid md:grid-cols-2 gap-8">
@@ -195,7 +217,7 @@ export default function Work({ data }: { data: SiteContent["work"] }) {
                 variant="fadeUp"
                 delay={0.1 + index * 0.08}
               >
-                <ProjectCard project={project} index={index + 1} />
+                <ProjectCard project={project} index={featured.length + index} />
               </AnimatedSection>
             ))}
           </div>

@@ -182,7 +182,7 @@
           "User-uploaded building models"
         ],
         "tags": ["Unity", "AR", "C#", "Urban Planning", "Research"],
-        "featured": true,
+        "featured": false,
         "github": "https://github.com/adibaemmaculate-beep",
         "learnMore": "#projects"
       },
